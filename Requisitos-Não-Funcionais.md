@@ -1,6 +1,3 @@
-# REQUISITOS NÃO-FUNCIONAIS
-
-
 RNF01: A interface deve ser responsiva e otimizada para dispositivos móveis.
 
 RNF02: O tempo de resposta das buscas deve ser inferior a 3 segundos.
