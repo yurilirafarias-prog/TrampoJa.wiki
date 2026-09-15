@@ -7,8 +7,7 @@ Embora já existam plataformas de freelancing no mercado muitas apresentam vulne
 
 	• Identificação Avançada: Integração de reconhecimento facial e cadastro biométrico.
 
-	• Validação de Identidade: Verificação rigorosa de documentos e checagem de histórico criminal para garantir
- a elegibilidade dos candidatos.
+	• Validação de Identidade: Verificação rigorosa de documentos e checagem de histórico criminal para garantir a elegibilidade dos candidatos.
 
 	• Reputação: Sistema de tokens para confirmação mútua da entrega do serviço.
 
