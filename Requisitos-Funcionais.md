@@ -1,6 +1,7 @@
 1. Requisitos Funcionais (RF)
 Os Requisitos Funcionais definem o que o sistema deve fazer.
 
+
 1.1.	Gerenciamento de Usuários e Perfil
 
 RF01: O sistema deve permitir o cadastro de dois tipos de usuário: Empresa (Contratante) e Freelancer (Prestador de Serviço).
@@ -10,6 +11,7 @@ RF02: O sistema deve permitir que ambos os usuários realizem login e logout seg
 RF03: O sistema deve permitir que o Freelancer e a empresa crie e edite um perfil completo com: foto, resumo, habilidades, localização, taxas de serviço e portfólio.
 
 RF04: O sistema deve permitir que a Empresa crie e edite um perfil com: informações corporativas e área de atuação.
+
 
 1.2. Reconhecimento Facial(Cadastro Biométrico)
 
@@ -38,6 +40,7 @@ RF14: O sistema deve registrar tentativas de autenticação (sucesso e falha).
 
 RF15: O sistema deve permitir múltiplas tentativas em caso de falha no reconhecimento.
 
+
 1.4. Gerenciamento de Vagas e Candidaturas
 
 RF16: O sistema deve permitir que a Empresa publique vagas com título, descrição, local, categoria, remuneração e duração.
@@ -58,6 +61,7 @@ RF21: O sistema deve permitir busca de vagas por palavra-chave, localização e 
 RF22: O sistema deve permitir busca de freelancers por habilidade, categoria e localização.
 
 RF23: O sistema deve disponibilizar chat interno após aceite da candidatura.
+
 
 1.6. Finalização e Avaliação
 
