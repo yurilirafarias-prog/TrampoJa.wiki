@@ -1,8 +1,8 @@
-1. Requisitos Funcionais (RF)
+# 1. Requisitos Funcionais (RF)
 Os Requisitos Funcionais definem o que o sistema deve fazer.
 
 
-1.1.	Gerenciamento de Usuários e Perfil
+## 1.1.	Gerenciamento de Usuários e Perfil
 
 RF01: O sistema deve permitir o cadastro de dois tipos de usuário: Empresa (Contratante) e Freelancer (Prestador de Serviço).
 
@@ -13,7 +13,7 @@ RF03: O sistema deve permitir que o Freelancer e a empresa crie e edite um perfi
 RF04: O sistema deve permitir que a Empresa crie e edite um perfil com: informações corporativas e área de atuação.
 
 
-1.2. Reconhecimento Facial(Cadastro Biométrico)
+## 1.2. Reconhecimento Facial(Cadastro Biométrico)
 
 RF05: O sistema deve processar a imagem e extrair características biométricas únicas do rosto.
 
@@ -26,7 +26,7 @@ RF09: O sistema deve permitir a exclusão dos dados biométricos conforme solici
 
 
 
-1.3 Autenticação e Uso do Reconhecimento Facial
+## 1.3 Autenticação e Uso do Reconhecimento Facial
 
 RF10: O sistema deve permitir login utilizando reconhecimento facial.
 
@@ -41,7 +41,7 @@ RF14: O sistema deve registrar tentativas de autenticação (sucesso e falha).
 RF15: O sistema deve permitir múltiplas tentativas em caso de falha no reconhecimento.
 
 
-1.4. Gerenciamento de Vagas e Candidaturas
+## 1.4. Gerenciamento de Vagas e Candidaturas
 
 RF16: O sistema deve permitir que a Empresa publique vagas com título, descrição, local, categoria, remuneração e duração.
 
@@ -54,7 +54,7 @@ RF16: O sistema deve permitir que a Empresa publique vagas com título, descriç
  RF20: O sistema deve permitir que a Empresa gerencie candidaturas (aceitar/rejeitar).
 
 
-1.5. Busca e Comunicação
+## 1.5. Busca e Comunicação
 
 RF21: O sistema deve permitir busca de vagas por palavra-chave, localização e categoria.
 
@@ -63,7 +63,7 @@ RF22: O sistema deve permitir busca de freelancers por habilidade, categoria e l
 RF23: O sistema deve disponibilizar chat interno após aceite da candidatura.
 
 
-1.6. Finalização e Avaliação
+## 1.6. Finalização e Avaliação
 
 RF24: O sistema deve permitir alteração de status do serviço (Aceito, Em andamento, Concluído, Cancelado).
 
