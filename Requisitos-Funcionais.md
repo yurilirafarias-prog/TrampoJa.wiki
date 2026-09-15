@@ -66,34 +66,3 @@ RF24: O sistema deve permitir alteração de status do serviço (Aceito, Em anda
 RF25: O sistema deve permitir avaliação mútua após conclusão do serviço.
 
 
-REQUISITOS NÃO-FUNCIONAIS
-
-
-RNF01: A interface deve ser responsiva e otimizada para dispositivos móveis.
-
-RNF02: O tempo de resposta das buscas deve ser inferior a 3 segundos.
-
-RNF03: Os dados devem ser protegidos com criptografia e uso de HTTPS.
-
-RNF04: O sistema deve oferecer autenticação em dois fatores (2FA).
-
-RNF05: O sistema deve ter disponibilidade mínima de 99,9%.
-
-RNF06: O sistema deve suportar até 50.000 usuários ativos.
-
-RNF07: O sistema deve estar em conformidade com a LGPD.
-
-
-
-
-REGRAS DE NEGÓCIO
-
-RN01: Um Freelancer só pode se candidatar se tiver pelo menos 80% do perfil preenchido.
-
-RN02: Empresas devem validar CNPJ antes de publicar vagas.
-
-RN03: O chat só será liberado após aceite da candidatura.
-
-RN04: A avaliação só será permitida após o status "Concluído".
-
-RN05: Vagas expiram automaticamente após 30 dias.
